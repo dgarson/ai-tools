@@ -1,0 +1,45 @@
+{
+  "mcpServers": {
+    "sequentialthinking-tools": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-sequentialthinking-tools"
+      ]
+    },
+    "memory": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-knowledge-graph",
+        "--memory-path",
+        "~/.genai/db/memory.jsonl"
+      ],
+      "autoapprove": [
+        "create_entities",
+        "create_relations",
+        "add_observations",
+        "delete_entities",
+        "delete_observations",
+        "delete_relations",
+        "read_graph",
+        "search_nodes",
+        "open_nodes"
+      ]
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/Users/davidgarson/dev/procore-secret-management-service-workspace",
+        "/Users/davidgarson/dev/vault",
+        "/Users/davidgarson/dev/terraform-aws-vault-building-blocks",
+        "/Users/davidgarson/dev/secrets-management-platform",
+        "/Users/davidgarson/dev/data-administration/rds/rds-user-provisioner",
+        "/Users/davidgarson/dev/rds-user-provisioner-rewrite",
+        "/Users/davidgarson/dev/claude-utils"
+      ]
+    }
+  }
+}
